@@ -1,0 +1,3 @@
+variant,frames,approx_idsw,idsw_per_1000_frames,tracking_precision_pct,tracking_coverage_pct,false_confirmations,scenario_pass,scenario_total,max_run_p99_ms
+Original_F4,365000,5851,16.030,94.441,98.820,20846,2,13,1.129
+Trimmed_RMS_F4,365000,143,0.392,99.9812,98.6953,117,13,13,1.324
